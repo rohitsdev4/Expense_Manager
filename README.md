@@ -1,264 +1,187 @@
-# ExpenseMan - Personal Business Management System
+# Expense Manager
 
-A comprehensive React-based business management application with Google Sheets integration and AI assistance.
+Short description of your project.  
+Example: A web app to track income, expenses, budgets, and spending insights.
 
-## 🚀 Features
+## Table of Contents
 
-### 📊 **Dashboard Analytics**
-- Real-time business performance metrics
-- Monthly profit/loss calculations
-- Interactive charts for income vs expenses
-- Expense category breakdown with pie charts
-- Site progress tracking
-- Labour payment status
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Environment Variables](#environment-variables)
+- [Available Scripts](#available-scripts)
+- [Usage](#usage)
+- [Testing](#testing)
+- [Deployment](#deployment)
+- [Contributing](#contributing)
+- [Troubleshooting](#troubleshooting)
+- [License](#license)
+- [Contact](#contact)
 
-### 💰 **Payments & Expenses Management**
-- Complete CRUD operations for payments and expenses
-- Advanced filtering by date range, category, and amount
-- Real-time search functionality
-- Sortable data tables
-- Export capabilities
-- Category management
+## Features
 
-### 🏗️ **Sites Management**
-- Project progress tracking with visual progress bars
-- Payment status monitoring (Paid/Partially Paid/Pending)
-- Project timeline management
-- Project value tracking
-- Site-specific analytics
+- Track income and expenses
+- Categorize transactions
+- View totals and summaries
+- Set monthly budget goals
+- Responsive UI for desktop and mobile
 
-### 👥 **Labour Management**
-- Staff information and role management
-- Salary and payment tracking
-- Balance calculations
-- Payment history
-- Role-based organization
+Replace this list with your actual features.
 
-### 🤝 **Clients Management**
-- Client contact information
-- Payment history tracking
-- Outstanding balance monitoring
-- Site associations
-- Client communication logs
+## Tech Stack
 
-### ✅ **Tasks & Habits** (Local Storage)
-- Task management with priority levels
-- Deadline tracking
-- Habit tracking with streak counters
-- Status monitoring (Pending/In Progress/Completed)
-- Productivity analytics
-- **Offline-first with local storage persistence**
-- **Works without internet connection**
+List your stack here. Example:
 
-### 🤖 **AI Assistant**
-- OpenRouter AI integration for business insights
-- Context-aware responses using real business data
-- Thinking mode for complex analysis
-- Natural language queries about business performance
-- Data-driven recommendations
+- Frontend: React, TypeScript, Tailwind CSS
+- Backend: Node.js, Express
+- Database: PostgreSQL / Supabase
+- Auth: JWT / Supabase Auth
+- Tooling: Vite, ESLint, Prettier
 
-## 🛠️ **Technical Features**
+## Project Structure
 
-### 🔄 **Google Sheets Integration**
-- Real-time data synchronization (every 30 seconds)
-- Automatic data parsing and validation
-- Error handling and retry mechanisms
-- Connection status monitoring
-- Offline-first approach with local mutations
+```txt
+Expense_Manager/
+|-- src/
+|   |-- components/
+|   |-- pages/
+|   |-- services/
+|   |-- hooks/
+|   |-- utils/
+|   `-- main.tsx
+|-- public/
+|-- tests/
+|-- .env.example
+|-- package.json
+`-- README.md
+```
 
-### 📱 **Progressive Web App (PWA)**
-- **Installable on mobile and desktop**
-- **Offline functionality for tasks and habits**
-- **Service worker for caching**
-- **App-like experience**
-- **Push notification support (future)**
-- **Background sync capabilities**
+Adjust this tree to match your project.
 
-### 🎨 **Modern UI/UX**
-- Responsive design (Desktop + Mobile)
-- Dark/Light theme support
-- Tailwind CSS styling
-- Smooth animations and transitions
-- Mobile-first navigation
-- Accessibility compliant
-
-### ⚙️ **State Management**
-- Context-based architecture
-- TypeScript for type safety
-- Persistent settings via localStorage
-- Real-time data updates
-- Optimistic UI updates
-
-## 🚀 **Getting Started**
+## Getting Started
 
 ### Prerequisites
-- Node.js 18+ 
-- npm or yarn
-- Google Sheets API key
-- Google Sheet with proper structure
+
+- Node.js >= 18
+- npm (or pnpm/yarn)
+- Git
 
 ### Installation
 
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd expenseman
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Start development server**
-   ```bash
-   npm run dev
-   ```
-
-4. **Open in browser**
-   ```
-   http://localhost:3001
-   ```
-
-### Configuration
-
-1. **Google Sheets Setup**
-   - Create a Google Sheet with the following sheets:
-     - `Main` - For payments and expenses data
-     - `Categories` - For expense categories
-     - `Labour` - For staff information
-     - `Sites` - For project information
-     - `Parties` - For client information
-
-2. **API Key Setup**
-   - Get a Google Sheets API key from Google Cloud Console
-   - Enable Google Sheets API
-   - Configure the API key in Settings
-
-3. **Sheet Structure**
-   
-   **Main Sheet Columns:**
-   - Date, Type, Amount, Category, Description, Labour, Site, Party
-
-   **Categories Sheet:**
-   - Category names (one per row)
-
-   **Labour Sheet:**
-   - Staff names and details
-
-   **Sites Sheet:**
-   - Site names and project information
-
-   **Parties Sheet:**
-   - Client names and contact information
-
-## 📱 **Usage**
-
-### Dashboard
-- View real-time business metrics
-- Monitor monthly profit/loss
-- Track site progress
-- Analyze expense patterns
-
-### Data Management
-- Add/Edit/Delete payments and expenses
-- Filter and search data
-- Export reports
-- Manage categories
-
-### AI Assistant
-- Ask questions about business performance
-- Get insights on spending patterns
-- Analyze profit trends
-- Receive data-driven recommendations
-
-### PWA Features
-- **Install the app** on your device for quick access
-- **Offline task and habit management** - works without internet
-- **Automatic updates** when new versions are available
-- **App shortcuts** for quick actions
-- **Responsive design** optimized for mobile and desktop
-
-### Settings
-- Configure Google Sheets connection
-- Set up API credentials
-- Customize theme preferences
-- Monitor sync status
-
-## 🔧 **Development**
-
-### Project Structure
-```
-src/
-├── components/          # Reusable UI components
-├── contexts/           # React contexts for state management
-├── pages/              # Main application pages
-├── services/           # API services and utilities
-├── types.ts            # TypeScript type definitions
-├── App.tsx             # Main application component
-└── index.tsx           # Application entry point
-```
-
-### Key Technologies
-- **React 19** - UI framework
-- **TypeScript** - Type safety
-- **Tailwind CSS** - Styling
-- **Vite** - Build tool
-- **Google Sheets API** - Data source
-- **Google Generative AI** - AI assistance
-
-### Build for Production
 ```bash
+# Clone repository
+git clone <your-repo-url>
+
+# Enter project directory
+cd Expense_Manager
+
+# Install dependencies
+npm install
+```
+
+### Run Locally
+
+```bash
+# Start development server
+npm run dev
+```
+
+Open `http://localhost:3000` (or the port shown in terminal).
+
+## Environment Variables
+
+Create a `.env` file in project root:
+
+```env
+# App
+NODE_ENV=development
+PORT=3000
+
+# Database
+DATABASE_URL=
+
+# Auth (if applicable)
+JWT_SECRET=
+
+# API (if applicable)
+API_BASE_URL=
+```
+
+Also add an `.env.example` with safe placeholder values.
+
+## Available Scripts
+
+Common scripts (adjust to your setup):
+
+- `npm run dev` - start local dev server
+- `npm run build` - create production build
+- `npm run preview` - preview production build locally
+- `npm run test` - run test suite
+- `npm run lint` - run lint checks
+- `npm run format` - format codebase
+
+## Usage
+
+Basic flow example:
+
+1. Create an account or sign in.
+2. Add income and expense transactions.
+3. Assign categories and dates.
+4. Review dashboard totals and trends.
+5. Compare monthly spending against budget.
+
+## Testing
+
+```bash
+# Run all tests
+npm run test
+
+# Run tests in watch mode (if available)
+npm run test:watch
+```
+
+If this project does not have tests yet, document manual test steps here.
+
+## Deployment
+
+Example deployment flow:
+
+```bash
+# Build app
 npm run build
+
+# Deploy command (replace with your platform)
+# vercel --prod
+# or
+# netlify deploy --prod
 ```
 
-### Preview Production Build
-```bash
-npm run preview
-```
+Document your actual deployment platform and required env vars.
 
-## 🔒 **Security**
+## Contributing
 
-- API keys are stored securely in localStorage
-- No sensitive data is exposed in the client
-- HTTPS required for production deployment
-- Input validation and sanitization
-- Error boundaries for graceful error handling
+1. Fork the repo.
+2. Create a feature branch: `git checkout -b feature/your-feature`
+3. Commit your changes.
+4. Push branch and open a pull request.
 
-## 🤝 **Contributing**
+## Troubleshooting
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
+- **Port already in use**: change `PORT` in `.env` or stop the conflicting process.
+- **Env vars not loading**: confirm `.env` is in project root and restart server.
+- **Build fails**: run `npm run lint` and fix reported issues.
+- **Dependency issues**: delete `node_modules` and lockfile, then reinstall.
 
-## 📄 **License**
+## License
 
-This project is licensed under the MIT License.
+Specify your license, for example:
 
-## 🆘 **Support**
+`MIT`
 
-For support and questions:
-- Check the documentation
-- Review the code comments
-- Open an issue on GitHub
+## Contact
 
-## 🎯 **Roadmap**
+Project maintainer: `<your-name>`  
+Email: `<your-email>`  
+Repository: `<your-repo-url>`
 
-- [x] **PWA functionality with offline support**
-- [x] **Local storage for tasks and habits**
-- [x] **Service worker for caching**
-- [x] **Install prompt for mobile/desktop**
-- [ ] Advanced reporting and analytics
-- [ ] Multi-user support
-- [ ] Push notifications
-- [ ] Integration with accounting software
-- [ ] Advanced AI features
-- [ ] Automated backup and sync
-- [ ] Custom dashboard widgets
-- [ ] API for third-party integrations
-
----
-
-**ExpenseMan** - Streamline your business management with intelligent automation and real-time insights.
